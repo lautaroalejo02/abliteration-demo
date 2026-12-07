@@ -1,0 +1,28 @@
+# virtualenvs and caches
+.venv/
+venv/
+venv-q4/
+__pycache__/
+*.pyc
+.cache/
+.pytest_cache/
+hf-home/
+hf-cache/
+
+# smoke / scratch runs (keep results/ in the repo)
+results_smoke/
+results_smoke2/
+results_smoke_en/
+results_quick/
+results_qwen4_quick/
+**/ckpt/
+
+# logs
+*.log
+
+# model outputs (edited checkpoints are huge)
+qwen4-ortho/
+qwen4/
+*-abliterated/
+*-ortho/
+*.safetensors
